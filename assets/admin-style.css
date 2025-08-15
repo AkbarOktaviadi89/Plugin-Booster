@@ -1,0 +1,58 @@
+/* admin-style.css */
+.cloaker-settings {
+  max-width: 900px;
+}
+.cloaker-card {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.cloaker-card h2 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+.cloaker-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.cloaker-grid label {
+  font-weight: 600;
+}
+.cloaker-grid .description {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+.cloaker-grid input[type="text"],
+.cloaker-grid input[type="number"],
+.cloaker-grid input[type="url"],
+.cloaker-grid textarea,
+.cloaker-grid select {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.inline-options label {
+  display: inline-block;
+  margin-right: 15px;
+  font-weight: normal;
+}
+textarea.large-text.code {
+  font-family: monospace;
+}
+@media (max-width: 768px) {
+  .cloaker-grid {
+    grid-template-columns: 1fr;
+  }
+}
